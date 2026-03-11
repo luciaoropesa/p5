@@ -20,8 +20,6 @@ public class ControladorCarritos {
         return servicioCarritos.anadirLinea(id,linea);
     }
 
-
-
     @DeleteMapping("/api/lineas/{idLinea}")
     @ResponseStatus(HttpStatus.NO_CONTENT) // Si sale bien, devuelve código 204 (No Content)
     public void borrarLinea(@PathVariable Long idLinea) {

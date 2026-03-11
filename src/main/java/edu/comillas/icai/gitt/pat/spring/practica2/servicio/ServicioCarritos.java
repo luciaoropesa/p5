@@ -42,7 +42,6 @@ public class ServicioCarritos {
     }
 
     //Solo queda borrar la línea
-
     @Transactional
     public void borrarLinea(Long idLinea) {
         logger.info("Servicio: Borrando línea " + idLinea);

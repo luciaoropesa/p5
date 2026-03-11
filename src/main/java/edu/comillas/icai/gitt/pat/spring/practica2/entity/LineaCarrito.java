@@ -2,6 +2,7 @@ package edu.comillas.icai.gitt.pat.spring.practica2.entity;
 
 import jakarta.persistence.*;
 
+
 @Entity
 public class LineaCarrito {
     @Id
