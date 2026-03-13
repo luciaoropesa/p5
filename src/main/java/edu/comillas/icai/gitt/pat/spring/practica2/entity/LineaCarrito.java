@@ -5,7 +5,6 @@ import jakarta.persistence.*;
 
 @Entity
 public class LineaCarrito {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY) public Long id;
 
