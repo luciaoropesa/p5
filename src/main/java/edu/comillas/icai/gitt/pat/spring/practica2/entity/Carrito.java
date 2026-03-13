@@ -9,6 +9,7 @@ import jakarta.persistence.Id;
 
 @Entity
 public class Carrito {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY) public Long idCarrito; //strategy significa que la base de datos se encargará de generar el id, y el tipo de generación es autoincremental
 
