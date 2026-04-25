@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<!-- Documento HTML5 -->
+<html lang="es">
+<!-- El atributo lang ayuda a accesibilidad, SEO y lectores de pantalla -->
+<head>
+    <!-- Codificacion UTF-8 para admitir tildes y caracteres especiales -->
+    <meta charset="UTF-8">
+    <!-- Titulo que aparece en la pestaña del navegador -->
+    <title>Multimedia - FunkiPop</title>
+
+    <!-- Enlace al archivo de estilos compartido por todas las paginas -->
+    <link rel="stylesheet" href="pract1.css"> <!-- REFERENCIA AL CSS -->
+
+</head>
+<body>
+
+    <!-- MENU DE NAVEGACION: mantiene la web conectada entre secciones -->
+    <nav>
+        <!-- Lista principal de navegacion de toda la web -->
+        <ul>
+            <!-- Cada enlace lleva a una seccion distinta del proyecto -->
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+            <li><a href="contacto.html">Pedir</a></li>
+        </ul>
+    </nav>
+
+    <!-- ENCABEZADO DE LA PAGINA -->
+    <header>
+        <!-- Titulo principal de la pagina multimedia -->
+        <h1>Zona Multimedia FunkiPop</h1>
+        <!-- Descripcion corta para explicar el objetivo de la seccion -->
+        <p>
+            En este apartado, encontrarás trailers donde aparecen nuestros personajes, por si quieres verlos en acción antes de decidirte a comprar. Además, cada vídeo va acompañado de una imagen del producto para que puedas identificarlo fácilmente.
+        </p>
+    </header>
+
+    <!-- BLOQUE DE VIDEO: se usan iframes porque los videos vienen de YouTube -->
+    <section>
+        <!-- Subtitulo de la seccion principal -->
+        <h2>Vídeos recomendados</h2>
+        <!-- Texto introductorio para orientar al usuario -->
+        <p>
+            En este apartado podrás ver contenido sobre personajes, novedades y colecciones.
+            Para revisar precios y stock, visita también la sección de catálogo.
+        </p>
+
+        <!-- SI QUIERES CONSEGUIRLO, TENDRAS QUE RELLENAR EL FORMULARIO EN LA SECCION PEDIR -->
+        <p>
+            Si quieres conseguirlo, tendrás que rellenar el formulario en la sección Pedir.
+        </p>
+
+        <!-- LISTA INFORMATIVA: orienta al usuario sobre qué puede hacer aquí -->
+        <ul>
+            <!-- Lista de ventajas para guiar la experiencia del usuario -->
+            <li>Descubre personajes populares.</li>
+            <li>Inspírate para tu próxima compra.</li>
+            <li>Compara tus favoritos antes de pedirlos.</li>
+        </ul>
+
+        <!-- CADA ARTICULO MULTIMEDIA TIENE EL VIDEO Y LA IMAGEN AL LADO -->
+        <article>
+            <!-- Nombre del personaje del bloque actual -->
+            <h3>SpiderMan</h3>
+            <p>Si eres fan de Marvel, este héroe no puede faltar en tu estantería.</p>
+            <table border="1">
+                <!-- Tabla simple de 2 columnas: video + imagen -->
+                <tr>
+                    <td>
+                        <!-- Video embebido desde YouTube -->
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/owfWVJoxXR4?si=BFPRUWsTdyJxSovE" title="Video de Funko Pop 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                    <td>
+                        <!-- Imagen del producto asociado al video -->
+                        <img src="https://www.juguetesabracadabra.es/103607-thickbox_default/funko-pop-marvel-spider-man-82500-marvel-funko.jpg" alt="Funko Spiderman" width="220">
+                    </td>
+                </tr>
+            </table>
+            <!-- Frase comercial de apoyo -->
+            
+        </article>
+
+        <article>
+            <h3>Carl Fredicksen</h3>
+            <p>Un clásico de Pixar para coleccionistas con corazón aventurero.</p>
+            <table border="1">
+                <tr>
+                    <td>
+                        <!-- Segundo video de la seccion -->
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/qoZo9MiICo0?si=fLS9jaZTEY6lsq2k" title="Video de Funko Pop 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                    <td>
+                        <!-- Imagen del personaje Carl -->
+                        <img src="https://m.media-amazon.com/images/I/610o0zp5NyL.jpg" alt="Funko Carl Fredicksen" width="220">
+                    </td>
+                </tr>
+            </table>
+            
+        </article>
+
+        <article>
+            <h3>Woody and Buzz</h3>
+             <p>¿Quién dijo que no podían ser amigos? Los juguetes también pueden ser buenos compañeros.</p>
+            <table border="1">
+                <tr>
+                    <td>
+                        <!-- Tercer video embebido -->
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/VhCDgv4x_pU?si=jYOjp_YW-wxC8AXZ" title="Video de Funko Pop 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                    <td>
+                        <!-- Imagen del pack de Toy Story -->
+                        <img src="https://media.wondercity.es/images/product/14814/50152/toy-story-pop-moment-vinyl-figurines-woody-and-buzz-30th-anniversary-9-cm" alt="Funko Woody and Buzz" width="220">
+                    </td>
+                </tr>
+            </table>
+           
+        </article>
+
+        <article>
+            <h3>Darth Vader</h3>
+             <p>El lado oscuro siempre tiene su sitio en tu colección.</p>
+            <table border="1">
+                <tr>
+                    <td>
+                        <!-- Video de Darth Vader (si YouTube lo bloquea, usar enlace de respaldo debajo) -->
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/8kpHK4YIwY4?si=0UDksbm-nuZRvJ2x" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+
+                    <td>
+                        <!-- Imagen del personaje Darth Vader -->
+                        <img src="https://m.media-amazon.com/images/I/71naycA-mLL._AC_UF894,1000_QL80_.jpg" alt="Funko Darth Vader" width="220">
+                    </td>
+                </tr>
+            </table>
+           
+            <!-- Enlace alternativo por si el iframe no carga en algun navegador/red -->
+            <p>Si este video no se muestra en tu navegador, puedes abrirlo en YouTube: <a href="https://www.youtube.com/results?search_query=darth+vader+star+wars" target="_blank" rel="noopener noreferrer">ver videos de Darth Vader</a>.</p>
+        </article>
+
+        <article>
+            <h3>Freddy Fazbear</h3>
+             <p>Para fans del verdadero terror nocturno, aquí tienes una figura que te hará temblar.</p>
+            <table border="1">
+                <tr>
+                    <td>
+                        <!-- Quinto video embebido -->
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/RP4UTOek0-Y?si=iW1YgkeM-WAVqVxV" title="Video de Funko Pop 5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                    <td>
+                        <!-- Imagen del personaje Freddy Fazbear -->
+                        <img src="https://playntoy.es/wp-content/uploads/2024/11/funko-freddy-fazbear-889698769518.jpg" alt="Funko Freddy Fazbear" width="220">
+                    </td>
+                </tr>
+            </table>
+           
+        </article>
+    </section>
+
+    <!-- PIE DE PAGINA: cierre visual con una llamada a la accion -->
+    <footer>
+        <!-- Mensaje final para redirigir al formulario de pedido -->
+        <p>¿Ya has elegido? Pásate por la sección <a href="contacto.html">pedir</a> y completa tu compra.</p>
+    </footer>
+
+</body>
+</html>

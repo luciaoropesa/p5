@@ -1,12 +1,24 @@
 package edu.comillas.icai.gitt.pat.spring.practica2;
 
-import org.springframework.http.HttpStatus;
-import org.springframework.web.bind.annotation.*;
-import org.springframework.web.server.ResponseStatusException;
-
+import java.util.Collection;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.ResponseStatus;
+import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.server.ResponseStatusException;
+
+
+@CrossOrigin(origins = {"http://localhost:5500", "http://127.0.0.1:5500", "http://localhost:8080"})
+//el crossorigin es para permitir que el frontend (que se ejecuta en el puerto 5500) pueda acceder a este backend (que se ejecuta en el puerto 8080). Si no lo pongo, el navegador bloquea la petición por seguridad. Con esto, le digo que permita peticiones desde esos orígenes específicos.s
 
 @RestController //con todo esto decimos que puede recibir peticiones
 //si hago un @RequestMaping("/api/carrito"), no tendría que copiar la ruta todo el rato. Podría sólo sobreescribir lo nuevo.
@@ -22,6 +34,12 @@ public class ControladorCarrito {
             carritos.put(carritoNuevo.idCarrito(), carritoNuevo);
             return carritoNuevo;
         }
+
+    @GetMapping("/api/carrito")
+    public Collection<ModeloCarrito> listar() {
+        return carritos.values();
+    }
+
         //para probar si fuciona --> Postman
     @GetMapping("/api/carrito/{idCarrito}") //para elegir el carrito que quiera (por ID)
     public ModeloCarrito buscar(@PathVariable Long idCarrito){

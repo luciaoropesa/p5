@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo - FunkiPop</title>
+    <link rel="stylesheet" href="pract1.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+            <li><a href="contacto.html">Pedir</a></li>
+        </ul>
+    </nav>
+
+    <table border="1" class="catalogo-tabla">
+        <caption>
+            <h2>Catálogo de productos</h2>
+            <p>Aquí podrá observar los productos ofertados hasta el momento, además de ver
+                la disponibilidad y precio de cada uno de ellos. Para más información, haga click en el apartado "Multimedia".
+                
+            </p>
+        </caption>
+        <thead>
+            <tr>
+                <th scope="col">Funko Pop</th>
+                <th scope="col">Película</th>
+                <th scope="col">Precio</th>
+                <th scope="col">Unidades en carrito (API)</th>
+                <th scope="col">Imagen</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr data-id-carrito="1" data-id-articulo="101" data-descripcion="Spiderman" data-precio="15.99">
+                <th scope="row">Spiderman</th>
+                <td>Spiderman</td>
+                <td>15.99</td>
+                <td class="stock">0</td>
+                <td><img src="https://www.juguetesabracadabra.es/103607-thickbox_default/funko-pop-marvel-spider-man-82500-marvel-funko.jpg" alt="Funko Spiderman" width="50"></td>
+            </tr>
+            <tr data-id-carrito="2" data-id-articulo="102" data-descripcion="Carl Fredicksen" data-precio="15.99">
+                <th scope="row">Carl Fredicksen</th>
+                <td>Up</td>
+                <td>15.99</td>
+                <td class="stock">0</td>
+                <td><img src="https://m.media-amazon.com/images/I/610o0zp5NyL.jpg" alt="Funko Carl Fredicksen" width="50"></td>
+            </tr>
+            <tr data-id-carrito="3" data-id-articulo="103" data-descripcion="Woody and Buzz" data-precio="33.99">
+                <th scope="row">Woody and Buzz</th>
+                <td>Toy Story</td>
+                <td>33.99</td>
+                <td class="stock">0</td>
+                <td><img src="https://media.wondercity.es/images/product/14814/50152/toy-story-pop-moment-vinyl-figurines-woody-and-buzz-30th-anniversary-9-cm" alt="Funko Woody and Buzz" width="50"></td>
+            </tr>
+            <tr data-id-carrito="4" data-id-articulo="104" data-descripcion="Darth Vader" data-precio="15.99">
+                <th scope="row">Darth Vader</th>
+                <td>Star Wars</td>
+                <td>15.99</td>
+                <td class="stock">0</td>
+                <td><img src="https://m.media-amazon.com/images/I/71naycA-mLL._AC_UF894,1000_QL80_.jpg" alt="Funko Darth Vader" width="50"></td>
+            </tr>
+            <tr data-id-carrito="5" data-id-articulo="105" data-descripcion="Freddy Fazbear" data-precio="15.99">
+                <th scope="row">Freddy Fazbear</th>
+                <td>Five Nights at Freddy's</td>
+                <td>15.99</td>
+                <td class="stock">0</td>
+                <td><img src="https://playntoy.es/wp-content/uploads/2024/11/funko-freddy-fazbear-889698769518.jpg" alt="Funko Freddy Fazbear" width="50"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="js/catalogo.js"></script>
+</body>
+</html>
+
